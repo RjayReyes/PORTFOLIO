@@ -12,6 +12,7 @@ body {
     background-color: #f4f4f4;
     color: #1C2541;
     line-height: 1.6;
+    padding: 16px;
 }
 
 /* Header and navigation */
@@ -109,13 +110,19 @@ section {
 }
 
 #about, #Skills {
-    background-color: white;
+    background-color: #e0eeee;
+    color:black ;
 }
 
 /* Skills */
 #Skills ul {
     list-style: none;
-    margin-top: 20px;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+
 }
 
 #Skills li {
