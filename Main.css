@@ -12,7 +12,8 @@ body {
     background-color: #f4f4f4;
     color: #1C2541;
     line-height: 1.6;
-
+    padding: 4%;
+}
 /* Header and navigation */
 header {
     background-color: #0B132B;
