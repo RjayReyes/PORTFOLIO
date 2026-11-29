@@ -51,7 +51,7 @@ section {
     text-align: center;
     min-height: auto;
     display: flex;
-    padding: 9% 4%;
+    padding: 10% 4%;
 }
 .home-content {
     display: flex;
@@ -76,10 +76,10 @@ section {
 .home-text p{
     color: #00bcd4;
     margin-bottom: 15px;
+}
 .home-image{
     width: 50%;
     text-align: center;
-}
 }
 .home-image img {
     width: 100%;
