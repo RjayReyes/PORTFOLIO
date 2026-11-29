@@ -10,13 +10,13 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #f4f4f4;
-    color: #333;
+    color: #1C2541;
     line-height: 1.6;
 }
 
 /* Header and navigation */
 header {
-    background-color: #222;
+    background-color: #0B132B;
     color: white;
     padding: 20px;
     text-align: center;
@@ -48,7 +48,7 @@ section {
 /* HOME PART */
 
 #home {
-    background-color: #222;
+    background-color: #1C2541;
     color: white;
     text-align: center;
     min-height: auto;
@@ -72,11 +72,11 @@ section {
     margin-bottom: 10px;
 }
 .home-text h3{
-    color: #00bcd4;
+    color: #5BC0BE;
     margin-bottom: 15px;
 }
 .home-text p{
-    color: #00bcd4;
+    color: #5BC0BE;
     margin-bottom: 15px;
 }
 .home-image{
@@ -120,7 +120,7 @@ section {
 
 #Skills li {
     display: inline-block;
-    background-color: #222;
+    background-color: #3A506B;
     color: white;
     padding: 10px 20px;
     margin: 8px;
@@ -140,11 +140,11 @@ section {
 }
 
 #home a:hover {
-    background-color: white;
+    background-color: #bdf1f1;
 }
 /* Footer */
 footer {
-    background-color: #222;
+    background-color: #0B132B;
     color: white;
     text-align: center;
     padding: 20px;
