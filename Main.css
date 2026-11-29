@@ -91,6 +91,9 @@ section {
     object-fit: cover;
     border-radius: 50%;
 }
+.home-text a {
+    margin-right: 15px;
+}
 
 #home h2 {
     font-size: 36px;
@@ -100,7 +103,6 @@ section {
     justify-content: space-between;
     width: 100%;
     gap: 40%;
-
 
 }
 
