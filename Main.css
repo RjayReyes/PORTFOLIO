@@ -142,7 +142,13 @@ section {
 #home a:hover {
     background-color: white;
 }
-
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
 .cursor-circle {
     width: 25px;
     height: 25px;
@@ -150,18 +156,10 @@ section {
     border: 2px solid #00bcd4;
     border-radius: 50%;
     position: fixed;
-    pointer-events: none;
+    top: 0;
+    left: 0;
     transform: translate(-50%, -50%);
-    z-index: 9999;
-    box-shadow: 0 0 15px #00bcd4,
-                0 0 30px #00bcd4;
-    transition: transform 0.1s ease;
-    
-}
-/* Footer */
-footer {
-    background-color: #222;
-    color: white;
-    text-align: center;
-    padding: 20px;
+    z-index: 999999;
+    pointer-events: none;
+    box-shadow: 0 0 15px #00bcd4;
 }
