@@ -1,0 +1,18 @@
+* {
+    cursor: none !important;
+}
+
+.cursor-circle {
+    cursor: none;
+}
+.cursor-circle::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    background: hsl(187, 100%, 42%);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
