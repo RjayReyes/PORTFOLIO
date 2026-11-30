@@ -56,11 +56,12 @@ body {
 }
 
 .home-text p {
-    font-size: 25px;
+    font-size: 20px;
     line-height: 1.6;
     color: white;
     padding-bottom: 25px;
     border-bottom: 1px solid #d5d2cc;
+    text-indent: 30px;
 }
 
 /* INTERESTS TITLE */
@@ -187,7 +188,7 @@ a:hover {
     width: 25px;
     height: 25px;
     background: rgba(0, 188, 212, 0.3);
-    border: 2px solid #00bcd4;
+    border: 2px solid #813ffc;
     border-radius: 50%;
     position: fixed;
     top: 0;
@@ -208,7 +209,7 @@ a:hover {
     content: "";
     width: 7px;
     height: 7px;
-    background: hsl(187, 100%, 42%);
+    background: #813ffc;
     border-radius: 50%;
     position: absolute;
     top: 50%;
