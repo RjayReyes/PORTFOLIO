@@ -43,6 +43,8 @@ nav a {
 nav a:hover {
     background-color: #813ffc;
     color: black;
+    transform: scale(1.08);
+    transition: transform 0.4s ease;
 }
 
 /* Portfolio sections */
@@ -142,7 +144,6 @@ section {
     flex-wrap: wrap;
     gap: 8px;
     justify-content: center;
-
 }
 
 #Skills li {
@@ -153,28 +154,8 @@ section {
     margin: 8px;
     border-radius: 20px;
 }
-#certificates ul{
-    list-style: none;
-    margin-top: 10px;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-    justify-content: center;
-}
-#certificates li {
-    display: inline-block;
-    background-color: #480db6;
-    color: white;
-}
-#certificates .button3{
-    display: inline-block;
-    background-color: #480db6;
-    color: white;
-    text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 5px;
-    font-weight: bold;
-}
+
+
 /* Links and buttons */
 #home .button1 {
     display: inline-block;
@@ -196,17 +177,39 @@ section {
     border-radius: 5px;
     font-weight: bold;
 }
-
 #home a:hover {
     background-color: #813ffc;
     color: black;
+    transform: scale(1.08);
+    transition: transform 0.4s ease;
 }
-#certificates a:hover {
-    background-color: #813ffc;
-    color: black;
-    padding: 12px 24px;
-    border-radius: 5px;
+
+/* Certificates */
+.certificate-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
 }
+
+.certificate-container img {
+    width: 30%;
+    height: 220px;
+    object-fit: contain;
+    border: 2px solid #480db6;
+    border-radius: 10px;
+}
+.certificate-container img {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.certificate-container img:hover {
+    transform: scale(1.08);
+    border-color: white;
+}
+
 /* Footer */
 footer {
     background-color: #0B132B;
