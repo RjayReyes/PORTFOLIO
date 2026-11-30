@@ -129,7 +129,11 @@ section {
     background-color: #020e1f;
     color:#722feee3;
 }
-
+#certificates {
+    background-color:#020e1f ;
+    color: #722feee3;
+    text-align: center;
+}
 /* Skills */
 #Skills ul {
     list-style: none;
@@ -149,7 +153,28 @@ section {
     margin: 8px;
     border-radius: 20px;
 }
-
+#certificates ul{
+    list-style: none;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+#certificates li {
+    display: inline-block;
+    background-color: #480db6;
+    color: white;
+}
+#certificates .button3{
+    display: inline-block;
+    background-color: #480db6;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    font-weight: bold;
+}
 /* Links and buttons */
 #home .button1 {
     display: inline-block;
@@ -176,9 +201,11 @@ section {
     background-color: #813ffc;
     color: black;
 }
-#home b:hover {
+#certificates a:hover {
     background-color: #813ffc;
     color: black;
+    padding: 12px 24px;
+    border-radius: 5px;
 }
 /* Footer */
 footer {
