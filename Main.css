@@ -9,13 +9,13 @@
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
-    color: #1C2541;
+    color: #f4f4f4;
+;
     line-height: 1.6;
 }
 /* Header and navigation */
 header {
-    background-color: #0B132B;
+    background-color: #020e1f;
     color: white;
     padding: 20px;
     text-align: center;
@@ -24,18 +24,19 @@ header {
 header h1 {
     margin-bottom: 10px;
     font-size: 40px;
+    color: #480db6;
 }
 
 nav a {
-    color: white;
+    color: rgb(248, 248, 248);
     text-decoration: none;
-    margin: -10px 12px;
-    font-size: 18px;
+    margin: -10px 30px;
+    font-size: 20px;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #00bcd4;
+    color: #813ffc;
 }
 
 /* Portfolio sections */
@@ -47,7 +48,7 @@ section {
 /* HOME PART */
 
 #home {
-    background-color: #1C2541;
+    background-color: #020e1f;
     color: white;
     text-align: center;
     min-height: auto;
@@ -69,13 +70,13 @@ section {
 .home-text h2{
     font-size: 40px;
     margin-bottom: 10px;
+    color: #722feee3;
 }
 .home-text h3{
-    color: #5BC0BE;
     margin-bottom: 15px;
 }
 .home-text p{
-    color: #5BC0BE;
+    color: white;
     margin-bottom: 15px;
 }
 .home-image{
@@ -105,13 +106,22 @@ section {
 }
 
 #home h3 {
-    color: #00bcd4;
+    color: white;
     margin-bottom: 15px;
 }
+#about {
+    background-color:#020e1f ;
+    color: white;
+}
 
-#about, #Skills {
-    background-color: #e0eeee;
-    color:black ;
+#about h2{
+    background-color:#020e1f ;
+    color: #722feee3;
+}
+
+#Skills {
+    background-color: #020e1f;
+    color:#480db6; ;
 }
 
 /* Skills */
@@ -127,7 +137,7 @@ section {
 
 #Skills li {
     display: inline-block;
-    background-color: #3A506B;
+    background-color: #041429;
     color: white;
     padding: 10px 20px;
     margin: 8px;
@@ -137,8 +147,18 @@ section {
 /* Links and buttons */
 #home a {
     display: inline-block;
-    background-color: #00bcd4;
-    color: #222;
+    background-color: #480db6;
+    color: white;
+    text-decoration: none;
+    padding: 12px 24px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+#home a1 {
+    display: inline-block;
+    background-color: rgb(19, 18, 18);
+    color: white;
     text-decoration: none;
     padding: 12px 24px;
     margin-top: 20px;
@@ -147,7 +167,12 @@ section {
 }
 
 #home a:hover {
-    background-color: #bdf1f1;
+    background-color: #813ffc;
+    color: black;
+}
+#home a1:hover {
+    background-color: #813ffc;
+    color: black;
 }
 /* Footer */
 footer {
