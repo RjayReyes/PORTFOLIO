@@ -118,17 +118,17 @@ section {
     margin-bottom: 15px;
 }
 #about {
-    background-color:#020e1f ;
+    background-color:#02152e ;
     color: white;
 }
 
 #about h2{
-    background-color:#020e1f ;
+    background-color:transparent ;
     color: #722feee3;
 }
 
 #Skills {
-    background-color: #020e1f;
+    background-color:#02152e ;
     color:#722feee3;
 }
 #certificates {
@@ -254,4 +254,47 @@ footer {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+}
+/* Clickable certificates */
+.certificate-container img {
+    cursor: pointer;
+}
+
+/* Enlarged image background */
+.certificate-viewer {
+    display: none;
+    position: fixed;
+    z-index: 1000000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+/* Enlarged certificate */
+.certificate-viewer img {
+    max-width: 85%;
+    max-height: 85%;
+    object-fit: contain;
+    border: 2px solid #813ffc;
+    border-radius: 10px;
+}
+
+/* X button */
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    background: transparent;
+    border: none;
+    font-size: 45px;
+    cursor: pointer;
+}
+
+.close-button:hover {
+    color: #813ffc;
 }
