@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -37,6 +38,7 @@
             Feel free to send me a message!
         </p>
 
+
         <div class="contact-container">
 
             <!-- CONTACT INFORMATION -->
@@ -51,7 +53,7 @@
 
                 <div class="contact-item">
                     <h4>Email</h4>
-                    <p>YOUR EMAIL ADDRESS</p>
+                    <p>reyesrjaycoddingacc01@gmail.com</p>
                 </div>
 
                 <div class="contact-item">
@@ -72,31 +74,42 @@
 
                 <h3>Send Me a Message</h3>
 
-                <form>
+                <form action="https://formsubmit.co/reyesrjaycoddingacc01@gmail.com"
+                      method="POST">
 
+                    <!-- EMAIL SUBJECT -->
+                    <input type="hidden"
+                           name="_subject"
+                           value="New Message from My Portfolio!">
 
-                    <form action="https://formsubmit.co/reyesrjaycoddingacc01@gmail.com" method="POST">
+                    <!-- VISITOR NAME -->
+                    <input type="text"
+                           name="name"
+                           placeholder="Your Name"
+                           required>
 
-                        <!-- Email subject -->
-                        <input type="hidden" name="_subject" value="New Message from My Portfolio!">
+                    <!-- VISITOR EMAIL -->
+                    <input type="email"
+                           name="email"
+                           placeholder="Your Email"
+                           required>
 
-                        <!-- Visitor's name -->
-                        <input type="text" name="name" placeholder="Your Name" required>
+                    <!-- MESSAGE SUBJECT -->
+                    <input type="text"
+                           name="message_subject"
+                           placeholder="Subject"
+                           required>
 
-                        <!-- Visitor's email -->
-                        <input type="email" name="email" placeholder="Your Email" required>
+                    <!-- MESSAGE -->
+                    <textarea name="message"
+                              placeholder="Write your message here..."
+                              rows="6"
+                              required></textarea>
 
-                        <!-- Message subject -->
-                        <input type="text" name="message_subject" placeholder="Subject" required>
-
-                        <!-- Visitor's message -->
-                        <textarea name="message" placeholder="Write your message here..." rows="6" required></textarea>
-
-                        <button type="submit">
-                            Send Message
-                        </button>
-
-                    </form>
+                    <!-- SUBMIT BUTTON -->
+                    <button type="submit">
+                        Send Message
+                    </button>
 
                 </form>
 
@@ -119,5 +132,4 @@
     <script src="script.js"></script>
 
 </body>
-
 </html>
