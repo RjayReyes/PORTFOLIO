@@ -1,27 +1,190 @@
-/* FOOTER */
-footer {
-    background-color: #0B110E;
-    padding: 25px;
+
+/* =================================
+   PROJECTS PAGE
+================================= */
+
+#projects-page {
+    background-color: #020e1f;
+    color: white;
+    min-height: 100vh;
+    padding: 60px 5%;
     text-align: center;
-    color: #888888;
+}
+
+#projects-page h2 {
+    font-size: 40px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+#projects-page h2 span {
+    color: #813ffc;
+}
+
+.projects-description {
+    color: #cccccc;
+    font-size: 16px;
+    margin-bottom: 60px;
+}
+
+
+/* PROJECT CARDS CONTAINER */
+
+.projects-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+
+/* INDIVIDUAL PROJECT CARD */
+
+.project-card {
+    width: 340px;
+    background-color: #020e1f;
+    border: 1px solid #480db6;
+    border-radius: 13px;
+    overflow: hidden;
+    text-align: left;
+
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: #813ffc;
+    box-shadow: 0 0 20px rgba(129, 63, 252, 0.3);
+}
+
+
+/* PROJECT IMAGES */
+
+.project-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid #480db6;
+}
+
+
+/* PROJECT NUMBER */
+
+.project-number {
+    color: #722feee3;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 65px;
+    font-weight: bold;
+}
+
+
+/* PROJECT INFORMATION */
+
+.project-info {
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-category {
+    color: #813ffc;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.project-info h3 {
+    color: white;
+    font-size: 23px;
+    margin: 12px 0;
+}
+
+.project-info p {
+    color: #cccccc;
+    line-height: 1.7;
     font-size: 14px;
+    margin-bottom: 20px;
 }
 
-* {
-    cursor: none !important;
+
+/* TECHNOLOGY TAGS */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
 }
 
-.cursor-circle {
-    cursor: none;
+.project-tags span {
+    background-color: #02152e;
+    color: #a77bff;
+
+    padding: 7px 12px;
+    border-radius: 5px;
+
+    font-size: 12px;
 }
-.cursor-circle::after {
-    content: "";
-    width: 7px;
-    height: 7px;
-    background: hsl(187, 100%, 42%);
-    border-radius: 50%;
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+
+
+/* PROJECT BUTTON */
+
+.project-button {
+    display: inline-block;
+    align-self: flex-start;
+
+    padding: 8px 15px;
+
+    border: 1px solid #480db6;
+    border-radius: 6px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+
+    transition: 0.3s ease;
+}
+
+.project-button:hover {
+    background-color: #813ffc;
+    border-color: #813ffc;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    #projects-page {
+        padding: 40px 5%;
+    }
+
+    #projects-page h2 {
+        font-size: 32px;
+    }
+
+    .project-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .projects-description {
+        margin-bottom: 35px;
+    }
+
 }
